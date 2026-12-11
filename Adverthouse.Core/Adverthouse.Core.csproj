@@ -1,19 +1,21 @@
 <Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
-		<TargetFramework>net11.0</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<RepositoryUrl>https://github.com/adverthouse/Adverthouse.Utilities/tree/master/Adverthouse.Core</RepositoryUrl>
 		<PackageTags>C#,Core,Utility</PackageTags>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-		<Version>10.0.2</Version>
+		<Version>10.0.3</Version>
 	</PropertyGroup>
 	<ItemGroup>
-		<PackageReference Include="Microsoft.AspNetCore.Authorization" Version="11.0.0" />
-		<PackageReference Include="Microsoft.AspNetCore.DataProtection.Extensions" Version="11.0.0" />
-		<PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.14" />
-		<PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="11.0.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Authorization" Version="10.0.16" />
+		<PackageReference Include="Microsoft.AspNetCore.DataProtection.Extensions" Version="10.0.16" />
+		<PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.15" />
+		<PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="2.3.15" />
+		<PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.16" />
 		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
 		<PackageReference Include="System.Net.Sockets" Version="4.3.0" />
-		<PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.23.0" />
+		<PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.25.0" />
 	</ItemGroup>
 </Project>

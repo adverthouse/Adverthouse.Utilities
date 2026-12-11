@@ -1,9 +1,9 @@
 <Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
-		<TargetFramework>net11.0</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
    	    <Nullable>enable</Nullable>
 		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-		<Version>10.0.2</Version>
+		<Version>10.0.3</Version>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<PackageTags>MongoDB,ElasticSearch,Redis,SQL Server</PackageTags>
 		<RunPostBuildEvent>OnOutputUpdated</RunPostBuildEvent>
@@ -14,15 +14,15 @@
 	<ItemGroup>
 		<PackageReference Include="Dapper" Version="2.1.100" />
 		<PackageReference Include="Microsoft.AspNet.WebApi.Client" Version="6.0.0" />
-		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="11.0.0" />
-		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.0" />
-		<PackageReference Include="Microsoft.Extensions.Options" Version="11.0.0" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.16" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.16" />
+		<PackageReference Include="Microsoft.Extensions.Options" Version="10.0.16" />
 		<PackageReference Include="MongoDB.Driver" Version="3.14.1" />
 		<PackageReference Include="NEST" Version="7.17.5" />
-		<PackageReference Include="StackExchange.Redis" Version="3.4.35" />
+		<PackageReference Include="StackExchange.Redis" Version="3.5.0" />
 		<PackageReference Include="System.Data.SqlClient" Version="4.9.1" />
-		<PackageReference Include="System.Linq.Dynamic.Core" Version="1.7.4" />
-		<PackageReference Include="Microsoft.Data.Sqlite.Core" Version="11.0.0" />
+		<PackageReference Include="System.Linq.Dynamic.Core" Version="1.8.0" />
+		<PackageReference Include="Microsoft.Data.Sqlite.Core" Version="10.0.16" />
 	</ItemGroup>
 	<ItemGroup>
 		<ProjectReference Include="..\Adverthouse.Core\Adverthouse.Core.csproj" />
